@@ -1,5 +1,7 @@
 # atg-framework
 
+> **Status: deprecated** (Nov 2026). Deprecated; do not build on this. Stopped.
+
 **Prototype implementation of Atomic Task Graph (ATG) concepts** for building more robust, efficient LLM-based agents.
 
 This is an **independent reimplementation** of ideas from the research literature. It is **not** an official release from the paper authors.
