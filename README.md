@@ -55,7 +55,7 @@ BibTeX:
 }
 ```
 
-This repository is the development tree for those ideas. The [local-llm-dev-tools catalog](https://github.com/themark-net/local-llm-dev-tools) links the ATG entry in TOOLS.md for analysis, feasibility scoring, and distilled methodology.
+This repository is the development tree for those ideas. The [Dolios catalog](https://github.com/themark-net/dolios) tracks the ATG entry in TOOLS.md for analysis, feasibility scoring, and distilled methodology.
 
 **Current status (stopped 2026-11-08):** Mark recorded a negative result on the live localized-repair bar and cancelled items 2 to 4. See the Status section above. The MVP loop is still implemented and covered by unit tests: compile a task to a DAG, run independent tools together, and repair a failed region without re-running frozen nodes. An offline example prints a two-branch sum. A live Ollama path reads `ATG_MODEL` (default `qwen2.5:14b`, Decision 0023). On 2026-10-06 `--live --model qwen2.5:14b --only` exited 0 with two parallel waves and sink value 25. The 2026-10-05 failures for `llama3.1:8b`, an earlier 14B parent-id edge, and `gemma4:latest` stay on Decision 0017. Not production-ready. The software license is MIT (Decision 0019).
 
@@ -77,7 +77,7 @@ Binding detail is in [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) and [`docs/D
 - `atg.history`: full graph snapshots (Decision 0009).
 - `atg.tools`: OpenAI-style JSON schema plus a same-name callable (Decision 0007).
 - `atg.validation`: acyclicity, `$ref` checks, and parent/subgraph interface checks.
-- `atg.planner`, `atg.executor`, `atg.thought`, `atg.repair`: the compile / run / check / repair loop (Decisions 0011–0014).
+- `atg.planner`, `atg.executor`, `atg.thought`, `atg.repair`: the compile / run / check / repair loop (Decisions 0011 to 0014).
 - `atg.integrations`: one-way callables for LangGraph and DSPy. They do not import those packages (Decision 0016).
 - `examples/toy_parallel.py`: offline by default. `--live` calls Ollama.
 - `tests/`: unit tests do not call a model. The integration mark is off unless `ATG_RUN_INTEGRATION=1`.
@@ -123,9 +123,9 @@ uv run python examples/toy_parallel.py --live
 - Paper (DOI): https://doi.org/10.48550/arXiv.2607.01942
 - Attribution policy: [docs/ATTRIBUTION.md](docs/ATTRIBUTION.md)
 - Cite this repo: [CITATION.cff](CITATION.cff) · [docs/citations.bib](docs/citations.bib)
-- Analysis & Tracking Repo: https://github.com/themark-net/local-llm-dev-tools (ATG section — feasibility ~75/100, distilled method, implementation guidance)
+- Analysis and tracking repo: https://github.com/themark-net/dolios (ATG section: feasibility ~75/100, distilled method, implementation guidance)
 - Usage: [`docs/USING.md`](docs/USING.md) · Next work: [`docs/NEXT.md`](docs/NEXT.md) · X publishing plan: [`docs/ops/x-publishing-handoff.md`](docs/ops/x-publishing-handoff.md)
 
 **License**: MIT (`LICENSE`). The software license is separate from the paper’s arXiv license.
 
-Contributions, experiments, and feedback welcome. This is our sandbox to turn the paper's promising architecture into tested, reusable code — with correct credit to Zhang et al. (2026).
+Contributions, experiments, and feedback welcome. This is our sandbox to turn the paper's promising architecture into tested, reusable code, with correct credit to Zhang et al. (2026).
