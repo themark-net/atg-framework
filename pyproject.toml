@@ -3,14 +3,14 @@ name = "atg-framework"
 version = "0.2.0"
 description = "Atomic Task Graph control library. Independent reimplementation of concepts from Zhang et al. (2026)."
 readme = "README.md"
-license = "MIT"
+license = "Apache-2.0"
 requires-python = ">=3.11"
 authors = [{ name = "themark-net" }]
 keywords = ["agents", "dag", "llm", "atg"]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
     "Intended Audience :: Developers",
-    "License :: OSI Approved :: MIT License",
+    "License :: OSI Approved :: Apache Software License",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",

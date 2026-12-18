@@ -57,7 +57,7 @@ BibTeX:
 
 This repository is the development tree for those ideas. The [Dolios catalog](https://github.com/themark-net/dolios) tracks the ATG entry in TOOLS.md for analysis, feasibility scoring, and distilled methodology.
 
-**Current status (stopped 2026-11-08):** Mark recorded a negative result on the live localized-repair bar and cancelled items 2 to 4. See the Status section above. The MVP loop is still implemented and covered by unit tests: compile a task to a DAG, run independent tools together, and repair a failed region without re-running frozen nodes. An offline example prints a two-branch sum. A live Ollama path reads `ATG_MODEL` (default `qwen2.5:14b`, Decision 0023). On 2026-10-06 `--live --model qwen2.5:14b --only` exited 0 with two parallel waves and sink value 25. The 2026-10-05 failures for `llama3.1:8b`, an earlier 14B parent-id edge, and `gemma4:latest` stay on Decision 0017. Not production-ready. The software license is MIT (Decision 0019).
+**Current status (stopped 2026-11-08):** Mark recorded a negative result on the live localized-repair bar and cancelled items 2 to 4. See the Status section above. The MVP loop is still implemented and covered by unit tests: compile a task to a DAG, run independent tools together, and repair a failed region without re-running frozen nodes. An offline example prints a two-branch sum. A live Ollama path reads `ATG_MODEL` (default `qwen2.5:14b`, Decision 0023). On 2026-10-06 `--live --model qwen2.5:14b --only` exited 0 with two parallel waves and sink value 25. The 2026-10-05 failures for `llama3.1:8b`, an earlier 14B parent-id edge, and `gemma4:latest` stay on Decision 0017. Not production-ready. The software license is Apache-2.0 (previously MIT, Decision 0019).
 
 The library runs without Grok. Start with [`docs/USING.md`](docs/USING.md) (newcomer, tool author, local model on nimo-class hardware, then adapters). Ordered next work is [`docs/NEXT.md`](docs/NEXT.md).
 
@@ -111,7 +111,7 @@ The offline example compiles a two-branch sum with a scripted model and prints `
 uv run python examples/toy_parallel.py --live
 ```
 
-`pip install -e .` also works. The optional `llm` extra installs LiteLLM. The software license is MIT.
+`pip install -e .` also works. The optional `llm` extra installs LiteLLM. The software license is Apache-2.0.
 
 ## Integration Notes
 
@@ -126,6 +126,6 @@ uv run python examples/toy_parallel.py --live
 - Analysis and tracking repo: https://github.com/themark-net/dolios (ATG section: feasibility ~75/100, distilled method, implementation guidance)
 - Usage: [`docs/USING.md`](docs/USING.md) · Next work: [`docs/NEXT.md`](docs/NEXT.md) · X publishing plan: [`docs/ops/x-publishing-handoff.md`](docs/ops/x-publishing-handoff.md)
 
-**License**: MIT (`LICENSE`). The software license is separate from the paper’s arXiv license.
+**License**: Apache-2.0 (`LICENSE`). The software license is separate from the paper’s arXiv license.
 
 Contributions, experiments, and feedback welcome. This is our sandbox to turn the paper's promising architecture into tested, reusable code, with correct credit to Zhang et al. (2026).

@@ -5,10 +5,12 @@ import atg
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def test_license_is_mit():
+def test_license_is_apache_2():
     text = (ROOT / "LICENSE").read_text(encoding="utf-8")
-    assert text.startswith("MIT License")
-    assert "Copyright (c) 2026 themark-net" in text
+    assert "Apache License" in text
+    assert "Version 2.0, January 2004" in text
+    notice = (ROOT / "NOTICE").read_text(encoding="utf-8")
+    assert "Copyright 2026 Mark Pleake" in notice
 
 
 def test_package_exports_version_and_attribution():
